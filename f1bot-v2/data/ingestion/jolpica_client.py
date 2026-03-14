@@ -1,4 +1,4 @@
-from ingestion.base_client import BaseClient
+from data.ingestion.base_client import BaseClient
 
 
 class JolpicaClient(BaseClient):
@@ -7,6 +7,8 @@ class JolpicaClient(BaseClient):
     
     async def fetch(self, endpoint :str, params = None) -> dict:
         return await self._get(endpoint,params)
+    
+
     
     
     
